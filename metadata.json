@@ -1,0 +1,6 @@
+{
+  "name": "Weather App | تطبيق الطقس",
+  "description": "A highly polished, bilingual weather application supporting English and Arabic with dynamic backgrounds, detailed forecasts, and Gemini AI weather insights.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
